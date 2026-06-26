@@ -1,0 +1,8 @@
+{
+  "name": "SMH - WELLNESS",
+  "description": "Wellness Evaluation for Lifestyle \u0026 Longevity through Nutrition, Education, Supplementation \u0026 Support. SMH WELLNESS is a premium digital consultation tool designed for Sierra Mountain Herbs. It bridges the gap between holistic health education and e-commerce conversion. By walking users through a personalized lifestyle and wellness assessment, the app generates a custom health profile and seamlessly recommends specific SMH herbal products to address their unique needs. For SMH distributors, it serves as a powerful, high-converting lead generation and client management tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

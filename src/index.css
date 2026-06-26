@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-luxury-gold: #f29818;
+  --color-luxury-gold-dark: #cc790a;
+  --color-brand-dominant: #11751a;
+  --color-brand-highlight: #f29818;
+  
+  /* Moss/Pine Forest Clinical Greens replacing Charcoal */
+  --color-charcoal-black: #050d06;
+  --color-charcoal-medium: #0c1f0f;
+  --color-charcoal-light: #16361a;
+  
+  /* Overriding standard neutral gray variables with matching clinical deep botanic greens */
+  --color-neutral-950: #040804;
+  --color-neutral-900: #081209;
+  --color-neutral-800: #102411;
+  --color-neutral-700: #1b381d;
+  --color-neutral-600: #28542b;
+  --color-neutral-500: #427c46;
+  --color-neutral-400: #7ebf83;
+  --color-neutral-300: #aaddae;
+  --color-neutral-200: #d5eed7;
+  --color-neutral-100: #ecefec;
+}
+
+body {
+  background-color: var(--color-charcoal-black);
+  color: #eeeeee;
+  font-family: var(--font-sans);
+  background-image: url('https://smh-wellness.com/wp-content/uploads/2026/06/Hero-Image.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Premium Glassmorphic Classes */
+.glass-panel {
+  background: rgba(4, 8, 4, 0.85);
+  backdrop-filter: blur(16px) saturate(130%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+  border: 1px solid rgba(126, 191, 131, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(4, 8, 4, 0.7);
+}
+
+.glass-panel-light {
+  background: rgba(22, 54, 26, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(126, 191, 131, 0.08);
+}
+
+.glass-panel-glow {
+  box-shadow: 
+    0 8px 32px 0 rgba(4, 8, 4, 0.45),
+    0 0 20px 0 rgba(17, 117, 26, 0.15);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(22, 54, 26, 0.65);
+  border-color: rgba(242, 152, 24, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 20px 40px 0 rgba(4, 8, 4, 0.6),
+    0 0 25px 0 rgba(242, 152, 24, 0.12);
+}
+
+/* Custom scrollbar styling in organic design colors */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-charcoal-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-charcoal-light);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-highlight);
+}
+
